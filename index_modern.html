@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bala Sankar — Power BI Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#06b6d4;
+      --glass: rgba(255,255,255,0.03);
+      --radius:14px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      background: linear-gradient(180deg,#071123 0%, #071b2a 100%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding-bottom:60px;
+    }
+    .container{max-width:1000px;margin:36px auto;padding:24px;}
+    header{
+      display:flex;
+      gap:16px;
+      align-items:center;
+      padding:20px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03));
+      border-radius:16px;
+      box-shadow:0 6px 30px rgba(2,6,23,0.6);
+      backdrop-filter: blur(6px);
+    }
+    .avatar{
+      width:96px;height:96px;border-radius:12px;background:linear-gradient(135deg,#06b6d4,#7c3aed);
+      display:flex;align-items:center;justify-content:center;font-weight:700;font-size:28px;color:#03101a;
+      flex:0 0 96px;
+    }
+    header .info h1{margin:0;font-size:20px;}
+    header .info p{margin:6px 0 0;color:var(--muted);font-size:14px}
+    .buttons{margin-left:auto;display:flex;gap:10px}
+    .btn{
+      border:0;padding:8px 12px;border-radius:10px;font-weight:600;background:transparent;color:var(--accent);
+      border:1px solid rgba(6,182,212,0.12);cursor:pointer;text-decoration:none;font-size:13px;
+    }
+    main{display:grid;grid-template-columns:1fr 340px;gap:20px;margin-top:22px}
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.03));
+      padding:18px;border-radius:var(--radius);box-shadow:0 6px 18px rgba(2,6,23,0.5);
+    }
+    .about h2,.skills h2,.projects h2,.contact h2{margin-top:0;color:#fff}
+    .skills ul{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
+    .skills li{background:var(--glass);padding:8px 10px;border-radius:8px;color:var(--muted);font-size:13px}
+    .project{
+      display:flex;flex-direction:column;gap:8px;padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(0,0,0,0.02));
+      border:1px solid rgba(255,255,255,0.02);
+    }
+    .project h3{margin:0;font-size:16px}
+    .meta{font-size:13px;color:var(--muted)}
+    .project .links{margin-top:8px;display:flex;gap:8px}
+    .linkbtn{background:transparent;border:1px solid rgba(255,255,255,0.04);padding:8px 10px;border-radius:10px;font-size:13px;color:var(--accent);text-decoration:none}
+    aside .card-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .contact .item{display:flex;gap:8px;align-items:center;margin-bottom:10px;color:var(--muted);font-size:14px}
+    footer{max-width:1000px;margin:28px auto;text-align:center;color:var(--muted);font-size:13px}
+    @media (max-width:900px){
+      main{grid-template-columns:1fr; padding:0}
+      .buttons{display:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">BS</div>
+      <div class="info">
+        <h1>Bala Sankar</h1>
+        <p>Aspiring Data Analyst / Power BI Analyst · Power BI • Excel • SQL</p>
+        <p style="color:var(--muted);font-size:13px;margin-top:8px">Email: <a href="mailto:pbsankar82@gmail.com" style="color:var(--accent)">pbsankar82@gmail.com</a> · Phone: 8143535510</p>
+      </div>
+      <div class="buttons">
+        <a class="btn" href="#projects">Projects</a>
+        <a class="btn" href="#contact">Contact</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card about" id="about">
+          <h2>About Me</h2>
+          <p style="color:var(--muted);margin-top:8px">
+            I am an aspiring Data Analyst focused on transforming raw data into actionable insights.
+            I build interactive Power BI dashboards, perform data cleaning & modeling, and create KPIs that support business decisions.
+          </p>
+        </div>
+
+        <div class="card skills" style="margin-top:16px">
+          <h2>Technical Skills</h2>
+          <ul>
+            <li><strong>Power BI</strong>: Data Cleaning, Modeling, KPI Creation, Dashboards, DAX</li>
+            <li><strong>Excel</strong>: Pivot Tables, Charts, Lookup Functions, Dashboarding</li>
+            <li><strong>SQL</strong>: SELECT, WHERE, GROUP BY, ORDER BY</li>
+            <li><strong>Tools</strong>: Power BI Desktop, Excel, GitHub</li>
+          </ul>
+        </div>
+
+        <div class="card projects" id="projects" style="margin-top:16px">
+          <h2>Projects</h2>
+
+          <div class="project">
+            <h3>Retail Sales Performance Dashboard</h3>
+            <div class="meta">Superstore Sales Dataset · Sales KPIs · Monthly Trends · Category & Regional Analysis · Maps</div>
+            <p style="color:var(--muted);margin-top:8px">Insights: Identified top-performing categories and seasonal sales patterns.</p>
+            <div class="links">
+              <a class="linkbtn" href="#" aria-label="Power BI link">View Power BI</a>
+              <a class="linkbtn" href="#" aria-label="Case study">Case Study</a>
+            </div>
+          </div>
+
+          <div class="project" style="margin-top:12px">
+            <h3>Financial KPI Dashboard</h3>
+            <div class="meta">Microsoft Financial Sample · Revenue, Profit & Expense KPIs · Trends · Country Comparison</div>
+            <p style="color:var(--muted);margin-top:8px">Insights: Identified profitable regions and months with revenue drop.</p>
+            <div class="links">
+              <a class="linkbtn" href="#" aria-label="Power BI link">View Power BI</a>
+              <a class="linkbtn" href="#" aria-label="Case study">Case Study</a>
+            </div>
+          </div>
+
+          <div class="project" style="margin-top:12px">
+            <h3>Customer Analytics Dashboard</h3>
+            <div class="meta">Customer/Sales Dataset · Segmentation · Customer Value · Repeat Behavior</div>
+            <p style="color:var(--muted);margin-top:8px">Insights: Highlighted high-value customers and underperforming regions.</p>
+            <div class="links">
+              <a class="linkbtn" href="#" aria-label="Power BI link">View Power BI</a>
+              <a class="linkbtn" href="#" aria-label="Case study">Case Study</a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <aside>
+        <div class="card contact" id="contact">
+          <div class="card-title">
+            <h2>Contact</h2>
+          </div>
+          <div class="item"><strong>Email:</strong>&nbsp;<a href="mailto:pbsankar82@gmail.com" style="color:var(--accent)">pbsankar82@gmail.com</a></div>
+          <div class="item"><strong>Phone:</strong>&nbsp;<span style="color:var(--muted)">8143535510</span></div>
+          <div class="item"><strong>LinkedIn:</strong>&nbsp;<a href="#" style="color:var(--accent)">Add your LinkedIn</a></div>
+          <div class="item"><strong>GitHub:</strong>&nbsp;<a href="#" style="color:var(--accent)">Add your GitHub</a></div>
+          <div style="margin-top:12px">
+            <a class="linkbtn" href="#" style="display:inline-block">Download Resume</a>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <h3 style="margin:0 0 8px 0">Quick Bio</h3>
+          <p style="color:var(--muted);margin:0">Aspiring Data Analyst skilled in Power BI, Excel and SQL. Portfolio content extracted from the resume file provided.</p>
+        </div>
+      </aside>
+    </main>
+
+  </div>
+
+  <footer>
+    Content sourced from uploaded resume. fileciteturn0file0
+  </footer>
+</body>
+</html>
